@@ -47,8 +47,9 @@ is in [`report/CAM_CW_2.pdf`](report/CAM_CW_2.pdf).
 
 | | |
 |---|---|
-| ![MLP vs ResNet solution surfaces](figures/surface-comp.png) | ![Grid norm error vs. neuron count](figures/MLP-error-1.png) |
+| ![MLP loss convergence across architectures](figures/MLP-conv-single-comp-2.png) | ![Grid norm error vs. neuron count](figures/MLP-error-2.png) |
 | ![ResNet loss convergence](figures/ResNet-conv.png) | ![ResNet solution surface](figures/ResNet-surf.png) |
+| ![single-layer64 vs. reference solution surfaces](figures/surface-comp.png) | ![MLP reference solution surface](figures/MLP-ref-sol.png) |
 
 More figures — including per-architecture convergence and solution plots,
 and repeat-run stability comparisons — are in [`figures/`](figures/).
