@@ -1,0 +1,8 @@
+# Requires Python 3.12 (jaxlib 0.6.0 has no wheels for newer interpreters).
+jax==0.6.0
+jaxlib==0.6.0
+optax==0.2.4
+numpy==2.2.5
+matplotlib==3.10.1
+chex==0.1.89
+scipy==1.15.2

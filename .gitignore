@@ -1,1 +1,5 @@
 .venv
+.venv-linux
+.ruff_cache
+__pycache__/
+output/
