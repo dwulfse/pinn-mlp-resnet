@@ -88,3 +88,7 @@ This started as coursework for MATH4064 (Computational & Applied
 Mathematics) at the University of Nottingham, and has since been cleaned up
 for presentation — the model architectures, hyperparameters, and results are
 unchanged from the original submission.
+
+## License
+
+Released under the [MIT License](LICENSE).
